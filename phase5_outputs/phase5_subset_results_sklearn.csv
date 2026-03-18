@@ -1,0 +1,4 @@
+name,features,train_acc,val_acc
+all_features,"['date_id', 'mom', 'mr', 'vol_filt', 'spread_z']",0.5133928571428571,0.5139949109414759
+drop_vol_filt,"['date_id', 'mom', 'mr', 'spread_z']",0.5133928571428571,0.5139949109414759
+drop_vol_filt_date_id,"['mom', 'mr', 'spread_z']",0.517219387755102,0.5292620865139949

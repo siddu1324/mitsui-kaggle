@@ -1,0 +1,19 @@
+{
+  "phase": 3,
+  "note": "Overfit run that reaches ~100% train accuracy",
+  "architecture": [
+    32
+  ],
+  "solver": "adam",
+  "activation": "relu",
+  "alpha": 1e-08,
+  "learning_rate_init": 0.001,
+  "max_iter": 4000,
+  "random_state": 42,
+  "train_shape": [
+    1874,
+    557
+  ],
+  "n_positive": 941,
+  "n_negative": 933
+}

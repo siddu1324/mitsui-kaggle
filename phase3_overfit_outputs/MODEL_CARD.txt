@@ -1,0 +1,15 @@
+
+Phase 3 — Overfit Model Summary
+===============================
+
+• Goal: find an architecture that can memorize the full dataset (no train/val split).
+• Best architecture: (32,)
+• Train accuracy: 1.0000
+• Train samples: 1874
+• Class balance: 941 positive / 933 negative
+• Total parameters: 17889
+• Artifacts:
+   - best_mlp.joblib
+   - loss_curve.png
+   - train_confidence_hist.png
+   - overfit_experiments.csv

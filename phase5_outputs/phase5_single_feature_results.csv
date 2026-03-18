@@ -1,0 +1,6 @@
+feature,train_acc,val_acc,ckpt
+mom,0.5089285714285714,0.5419847328244275,phase5_outputs/single_mom.keras
+mr,0.49362244897959184,0.5063613231552163,phase5_outputs/single_mr.keras
+spread_z,0.48596938775510207,0.4910941475826972,phase5_outputs/single_spread_z.keras
+date_id,0.48278061224489793,0.46564885496183206,phase5_outputs/single_date_id.keras
+vol_filt,0.48341836734693877,0.46564885496183206,phase5_outputs/single_vol_filt.keras
